@@ -1,6 +1,26 @@
 {
   "checksums": [
     {
+      "id": "github_release/github.com/azu/dockerfile-pin/v1.7.0/dockerfile-pin_darwin_amd64.tar.gz",
+      "checksum": "5BA9D6AA2F098848C90792864DAF6D8B7E4C61513F7757A49D4862A3F76B9736",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/azu/dockerfile-pin/v1.7.0/dockerfile-pin_darwin_arm64.tar.gz",
+      "checksum": "D2A86D872BCBA4C7D871CFDD1029FF345624F30D0E42EEF3DC8C22F803E0EB59",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/azu/dockerfile-pin/v1.7.0/dockerfile-pin_linux_amd64.tar.gz",
+      "checksum": "2341BE0470AB1C6766E7548158DBEEAD089242BA5F5ADC6F7CB9B08FAA5782B4",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/azu/dockerfile-pin/v1.7.0/dockerfile-pin_linux_arm64.tar.gz",
+      "checksum": "E8C63842611A339419068A65D2C9BE0A8E64B316CB496C7DBBE283ECE839EF4B",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/golangci/golangci-lint/v2.15.0/golangci-lint-2.15.0-darwin-amd64.tar.gz",
       "checksum": "767B899A28285E88DED2823D5DCC4BC5EF681173EB2D80F029A7B17EE4ECE3B8",
       "algorithm": "sha256"

@@ -249,6 +249,19 @@ This repository uses [pinact](https://github.com/suzuki-shunsuke/pinact) to upda
 $ GITHUB_TOKEN="$(gh auth token)" pinact run --update --min-age 14
 ```
 
+### Verify Dockerfile image pins
+
+The Dockerfile Pin workflow checks that each pinned tag in [Dockerfile](./Dockerfile)
+currently resolves to its recorded digest. To run the same check locally with aqua:
+
+```bash
+aqua exec -- dockerfile-pin check --verify-tag -f Dockerfile
+```
+
+An upstream rebuild can move a tag even if the Dockerfile has not changed.
+If the check fails, confirm that the tag and image are the ones you intend to use
+before updating the pinned digest.
+
 ## License
 
 Apache License 2.0
